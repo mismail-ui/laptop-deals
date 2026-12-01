@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30 17:06 UTC",
+  "updated": "2026-12-01 07:48 UTC",
   "status": "ok",
   "provider": "serpapi",
   "items": [
@@ -170,6 +170,20 @@
       "firstSeen": "2026-11-27",
       "source": "search",
       "link": "https://www.linkedin.com/posts/lowe-oliver_lowe-oliver-is-pleased-to-be-working-with-activity-7518239152568700928-GKTB"
+    },
+    {
+      "id": "7517867342350135297",
+      "headline": "... collected, tracked and processed correctly, with certification provided.",
+      "snippet": "... collected, tracked and processed correctly, with certification provided. If you've got redundant IT equipment taking up space, get in touch to see how we ...",
+      "kind": "ITAD / buyer advert",
+      "region": "Unspecified",
+      "qty": null,
+      "models": [],
+      "price": null,
+      "posted": "2026-10-19",
+      "firstSeen": "2026-12-01",
+      "source": "search",
+      "link": "https://www.linkedin.com/posts/j-brand-ltd_what-happens-to-your-old-it-equipment-when-activity-7517867342350135297-PR1a"
     },
     {
       "id": "7516679596285575169",
