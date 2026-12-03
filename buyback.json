@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02 14:30 UTC",
+  "updated": "2026-12-03 18:54 UTC",
   "status": "ok",
   "provider": "serpapi",
   "items": [
@@ -310,20 +310,6 @@
       "firstSeen": "2026-11-24",
       "source": "search",
       "link": "https://www.linkedin.com/posts/sagar-sagar-b7a80b146_ewastemanagement-batteryrecycling-batterywaste-activity-7513061591886544896-QLut"
-    },
-    {
-      "id": "7512389819340275713",
-      "headline": "Avoid Office Clearance Disasters with Our 30-Day Countdown",
-      "snippet": "... office clearance countdown — from the day you ... Where did your last batch of decommissioned laptops actually go? ... Office clearance quietly includes ...",
-      "kind": "For sale",
-      "region": "Unspecified",
-      "qty": null,
-      "models": [],
-      "price": null,
-      "posted": "2026-10-04",
-      "firstSeen": "2026-11-24",
-      "source": "search",
-      "link": "https://www.linkedin.com/posts/valerie-suriato_officemove-facilitiesmanagement-singaporebusiness-activity-7512389819340275713-PRrd"
     }
   ]
 }
