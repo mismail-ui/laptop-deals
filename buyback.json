@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04 23:57 UTC",
+  "updated": "2026-12-05 14:29 UTC",
   "status": "ok",
   "provider": "serpapi",
   "items": [
@@ -296,20 +296,6 @@
       "firstSeen": "2026-11-24",
       "source": "search",
       "link": "https://www.linkedin.com/posts/sagar-sagar-b7a80b146_itad-itassetdisposition-ewaste-activity-7513610459640430592-7v9F"
-    },
-    {
-      "id": "7513061591886544896",
-      "headline": "Responsible E-Waste & Battery Disposal Solutions",
-      "snippet": "Choose a trusted e-waste partner. Looking for a reliable partner for your organization's ITAD & e-waste disposal requirements? Let's connect ...",
-      "kind": "Needs disposal",
-      "region": "Unspecified",
-      "qty": null,
-      "models": [],
-      "price": null,
-      "posted": "2026-10-06",
-      "firstSeen": "2026-11-24",
-      "source": "search",
-      "link": "https://www.linkedin.com/posts/sagar-sagar-b7a80b146_ewastemanagement-batteryrecycling-batterywaste-activity-7513061591886544896-QLut"
     }
   ]
 }
