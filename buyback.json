@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06 14:30 UTC",
+  "updated": "2026-12-06 23:27 UTC",
   "status": "ok",
   "provider": "serpapi",
   "items": [
@@ -201,10 +201,10 @@
     },
     {
       "id": "7516430256958914562",
-      "headline": "Centerprise International ADISA ICT Asset Recovery Standard ...",
-      "snippet": "For organisations retiring IT equipment, this ... The UK's new Digital Waste Tracking service is now live. ... for sale ...",
+      "headline": "Centerprise International ADISA ICT Asset Recovery ...",
+      "snippet": "For organisations retiring IT equipment, this provides independent assurance ... for sale, and how audit-ready reporting turns resale into a controlled ...",
       "kind": "For sale",
-      "region": "UK",
+      "region": "Unspecified",
       "qty": null,
       "models": [],
       "price": null,
@@ -282,6 +282,20 @@
       "firstSeen": "2026-11-24",
       "source": "search",
       "link": "https://www.linkedin.com/posts/tunmer_cybersecurityawarenessmonth-superstitionsaturday-activity-7514656234864779264-zxlY"
+    },
+    {
+      "id": "7513944041395359744",
+      "headline": "First Week in Data Centre Job: What to Focus On | iCobus Ltd ...",
+      "snippet": "... UK ICT infrastructure market right now. The ... IT equipment, networking, power, cooling, life ... for sale or joint venture. The article below ...",
+      "kind": "For sale",
+      "region": "UK",
+      "qty": null,
+      "models": [],
+      "price": null,
+      "posted": "2026-10-08",
+      "firstSeen": "2026-12-06",
+      "source": "search",
+      "link": "https://www.linkedin.com/posts/icobus_first-week-on-a-live-site-activity-7513944041395359744-SPmo"
     }
   ]
 }
