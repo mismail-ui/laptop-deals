@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05 23:18 UTC",
+  "updated": "2026-12-06 14:30 UTC",
   "status": "ok",
   "provider": "serpapi",
   "items": [
@@ -282,20 +282,6 @@
       "firstSeen": "2026-11-24",
       "source": "search",
       "link": "https://www.linkedin.com/posts/tunmer_cybersecurityawarenessmonth-superstitionsaturday-activity-7514656234864779264-zxlY"
-    },
-    {
-      "id": "7513610459640430592",
-      "headline": "IT Asset & Battery Material Inspection Services",
-      "snippet": "... Looking for a reliable ITAD and e-waste disposal partner? We welcome opportunities to support corporate companies, IT service providers, data centers, OEMs ...",
-      "kind": "Needs disposal",
-      "region": "Unspecified",
-      "qty": null,
-      "models": [],
-      "price": null,
-      "posted": "2026-10-07",
-      "firstSeen": "2026-11-24",
-      "source": "search",
-      "link": "https://www.linkedin.com/posts/sagar-sagar-b7a80b146_itad-itassetdisposition-ewaste-activity-7513610459640430592-7v9F"
     }
   ]
 }
