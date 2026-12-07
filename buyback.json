@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06 23:27 UTC",
+  "updated": "2026-12-07 17:14 UTC",
   "status": "ok",
   "provider": "serpapi",
   "items": [
@@ -282,20 +282,6 @@
       "firstSeen": "2026-11-24",
       "source": "search",
       "link": "https://www.linkedin.com/posts/tunmer_cybersecurityawarenessmonth-superstitionsaturday-activity-7514656234864779264-zxlY"
-    },
-    {
-      "id": "7513944041395359744",
-      "headline": "First Week in Data Centre Job: What to Focus On | iCobus Ltd ...",
-      "snippet": "... UK ICT infrastructure market right now. The ... IT equipment, networking, power, cooling, life ... for sale or joint venture. The article below ...",
-      "kind": "For sale",
-      "region": "UK",
-      "qty": null,
-      "models": [],
-      "price": null,
-      "posted": "2026-10-08",
-      "firstSeen": "2026-12-06",
-      "source": "search",
-      "link": "https://www.linkedin.com/posts/icobus_first-week-on-a-live-site-activity-7513944041395359744-SPmo"
     }
   ]
 }
