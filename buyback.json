@@ -1,8 +1,22 @@
 {
-  "updated": "2026-12-07 17:14 UTC",
+  "updated": "2026-12-08 05:43 UTC",
   "status": "ok",
   "provider": "serpapi",
   "items": [
+    {
+      "id": "7533638383147950080",
+      "headline": "URGENT: ITAD Partner Required – Swindon Area (Collection Tomorrow, Wed 2nd Dec) We are looking for a reliable…",
+      "snippet": "URGENT: ITAD Partner Required – Swindon Area (Collection Tomorrow, Wed 2nd Dec) We are looking for a reliable, fully accredited ITAD partner local to the ...",
+      "kind": "Needs disposal",
+      "region": "Unspecified",
+      "qty": null,
+      "models": [],
+      "price": null,
+      "posted": "2026-12-01",
+      "firstSeen": "2026-12-08",
+      "source": "search",
+      "link": "https://www.linkedin.com/posts/georgescott18_itad-itassetdisposition-swindon-activity-7533638383147950080-aSn7"
+    },
     {
       "id": "7528836388616613888",
       "headline": "Looking for recommendations – IT Equipment Disposal & Recycling I'm looking to connect with companies special…",
