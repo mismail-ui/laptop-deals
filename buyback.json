@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09 02:45 UTC",
+  "updated": "2026-12-09 19:06 UTC",
   "status": "ok",
   "provider": "serpapi",
   "items": [
@@ -117,8 +117,8 @@
     },
     {
       "id": "7522948373553803264",
-      "headline": "Recommendations Wanted – IT Asset Disposal / Recycling (WEEE) We're looking to clear a substantial quantity o…",
-      "snippet": "Recommendations Wanted – IT Asset Disposal / Recycling (WEEE) We're looking to clear a substantial quantity of redundant IT equipment accumulated over the ...",
+      "headline": "... any recommendations!",
+      "snippet": "... any recommendations! #ITAssetDisposal #ITAD #WEEE #ITRecycling ... Close menu. I would suggest contacting any of these companies Vyta n2s Rapid IT Lifecycle Asset ...",
       "kind": "Needs disposal",
       "region": "Unspecified",
       "qty": null,
@@ -268,6 +268,20 @@
       "firstSeen": "2026-11-26",
       "source": "search",
       "link": "https://www.linkedin.com/posts/simon-priest-87372a58_revivedtech-circulareconomy-itad-activity-7516242818118492160-eYSY"
+    },
+    {
+      "id": "7516132574356951040",
+      "headline": "ILM Highland - Carousel",
+      "snippet": "... IT equipment ... Actually putting practical processes in place is another ♻️ Looking for a more practical approach to electrical recycling for your business?",
+      "kind": "Needs disposal",
+      "region": "Unspecified",
+      "qty": null,
+      "models": [],
+      "price": null,
+      "posted": "2026-10-14",
+      "firstSeen": "2026-12-09",
+      "source": "search",
+      "link": "https://www.linkedin.com/posts/ilm-highland_is-unused-tech-taking-up-valuable-space-in-activity-7516132574356951040-f_lF"
     },
     {
       "id": "7515333487055413249",
