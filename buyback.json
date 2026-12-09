@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08 05:43 UTC",
+  "updated": "2026-12-09 02:45 UTC",
   "status": "ok",
   "provider": "serpapi",
   "items": [
@@ -117,8 +117,8 @@
     },
     {
       "id": "7522948373553803264",
-      "headline": "... any recommendations!",
-      "snippet": "... any recommendations! #ITAssetDisposal #ITAD #WEEE #ITRecycling ... Close menu. I would suggest contacting any of these companies Vyta n2s Rapid IT Lifecycle Asset ...",
+      "headline": "Recommendations Wanted – IT Asset Disposal / Recycling (WEEE) We're looking to clear a substantial quantity o…",
+      "snippet": "Recommendations Wanted – IT Asset Disposal / Recycling (WEEE) We're looking to clear a substantial quantity of redundant IT equipment accumulated over the ...",
       "kind": "Needs disposal",
       "region": "Unspecified",
       "qty": null,
@@ -128,6 +128,20 @@
       "firstSeen": "2026-11-19",
       "source": "search",
       "link": "https://www.linkedin.com/posts/mark-bricknell_itassetdisposal-itad-weee-activity-7522948373553803264-ZvgS"
+    },
+    {
+      "id": "7520529143373996035",
+      "headline": "Clear Redundant IT Assets for Year-End Value Recovery",
+      "snippet": "Got redundant IT equipment? Vortex Circular Solutions, we help businesses recover value from their surplus technology through reuse, refurbishment and ...",
+      "kind": "For sale",
+      "region": "Unspecified",
+      "qty": null,
+      "models": [],
+      "price": null,
+      "posted": "2026-10-26",
+      "firstSeen": "2026-12-09",
+      "source": "search",
+      "link": "https://www.linkedin.com/posts/vortex-circular-solutions_circulareconomy-itad-valuerecovery-activity-7520529143373996035-Yfbf"
     },
     {
       "id": "7519336896553050112",
@@ -268,34 +282,6 @@
       "firstSeen": "2026-11-24",
       "source": "search",
       "link": "https://www.linkedin.com/posts/xavier-van-hove-ab908411_founders-startupreality-entrepreneurlife-activity-7515333487055413249-tyJV"
-    },
-    {
-      "id": "7514656582119653376",
-      "headline": "Securely Dispose of Old Laptops and Data",
-      "snippet": "Securely Dispose of Old Laptops and Data ... If you're an MSP or communications provider looking for a dependable white-label technical partner, let's talk.",
-      "kind": "Needs disposal",
-      "region": "Unspecified",
-      "qty": null,
-      "models": [],
-      "price": null,
-      "posted": "2026-10-10",
-      "firstSeen": "2026-11-24",
-      "source": "search",
-      "link": "https://www.linkedin.com/posts/your-it-specialist-ltd_do-you-know-where-your-old-laptops-and-hard-activity-7514656582119653376-AhqR"
-    },
-    {
-      "id": "7514656234864779264",
-      "headline": "Cybersecurity is a team sport, not just ITs job",
-      "snippet": "Physical IT equipment can also create significant information-security risks. ... for sale. Criminals feed it into software that tries the same combination ...",
-      "kind": "For sale",
-      "region": "Unspecified",
-      "qty": null,
-      "models": [],
-      "price": null,
-      "posted": "2026-10-10",
-      "firstSeen": "2026-11-24",
-      "source": "search",
-      "link": "https://www.linkedin.com/posts/tunmer_cybersecurityawarenessmonth-superstitionsaturday-activity-7514656234864779264-zxlY"
     }
   ]
 }
