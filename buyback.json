@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10 20:59 UTC",
+  "updated": "2026-12-11 22:07 UTC",
   "status": "ok",
   "provider": "serpapi",
   "items": [
@@ -282,20 +282,6 @@
       "firstSeen": "2026-12-09",
       "source": "search",
       "link": "https://www.linkedin.com/posts/ilm-highland_is-unused-tech-taking-up-valuable-space-in-activity-7516132574356951040-f_lF"
-    },
-    {
-      "id": "7515333487055413249",
-      "headline": "Monday Admin Struggles for Founders | Xavier Van Hove ...",
-      "snippet": "Is it equipment? If so, check capital allowances. Tesco £60 → Staff welfare ... McKinsey estimates fewer than 1 million of those are viable candidates for sale.",
-      "kind": "For sale",
-      "region": "UK",
-      "qty": null,
-      "models": [],
-      "price": "£60",
-      "posted": "2026-10-12",
-      "firstSeen": "2026-11-24",
-      "source": "search",
-      "link": "https://www.linkedin.com/posts/xavier-van-hove-ab908411_founders-startupreality-entrepreneurlife-activity-7515333487055413249-tyJV"
     }
   ]
 }
