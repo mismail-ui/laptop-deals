@@ -1,8 +1,24 @@
 {
-  "updated": "2026-12-11 22:07 UTC",
+  "updated": "2026-12-12 20:53 UTC",
   "status": "ok",
   "provider": "serpapi",
   "items": [
+    {
+      "id": "7534562736006004736",
+      "headline": "UK Biotech Company IP & Assets for Sale",
+      "snippet": "... IT equipment – 15 Lenovo ThinkPad laptops with monitors, and 2 printers ... UK Biotech Company IP & Assets for Sale. View organization page for BPI ...",
+      "kind": "For sale",
+      "region": "UK",
+      "qty": null,
+      "models": [
+        "Lenovo ThinkPad"
+      ],
+      "price": null,
+      "posted": "2026-12-04",
+      "firstSeen": "2026-12-12",
+      "source": "search",
+      "link": "https://www.linkedin.com/posts/bpi-asset-advisory-ltd_business-sale-project-leaven-ip-assets-activity-7534562736006004736--A5f"
+    },
     {
       "id": "7533638383147950080",
       "headline": "URGENT: ITAD Partner Required – Swindon Area (Collection Tomorrow, Wed 2nd Dec) We are looking for a reliable…",
@@ -16,6 +32,34 @@
       "firstSeen": "2026-12-08",
       "source": "search",
       "link": "https://www.linkedin.com/posts/georgescott18_itad-itassetdisposition-swindon-activity-7533638383147950080-aSn7"
+    },
+    {
+      "id": "7533440370098229249",
+      "headline": "Honest IT Advice for UK Businesses | Techfident Limited ...",
+      "snippet": "How to Prepare an IT Business for Sale · Questions to Ask Before Buying IT Equipment · Best Practices for IT Business Sales · How to Sell Tech to Big Companies.",
+      "kind": "For sale",
+      "region": "UK",
+      "qty": null,
+      "models": [],
+      "price": null,
+      "posted": "2026-12-01",
+      "firstSeen": "2026-12-12",
+      "source": "search",
+      "link": "https://www.linkedin.com/posts/techfident_businesstechnology-itprocurement-ukbusiness-activity-7533440370098229249-p10L"
+    },
+    {
+      "id": "7533166658576637952",
+      "headline": "... for sale is enough for a very detailed phishing campaign.",
+      "snippet": "... for sale is enough for a very detailed phishing campaign. Imagine one of the ... Now that we install OT equipment on networks built with IT equipment ...",
+      "kind": "For sale",
+      "region": "Unspecified",
+      "qty": null,
+      "models": [],
+      "price": null,
+      "posted": "2026-11-30",
+      "firstSeen": "2026-12-12",
+      "source": "search",
+      "link": "https://www.linkedin.com/posts/michosch_we-asked-7-canadian-cybersecurity-experts-activity-7533166658576637952-cWes"
     },
     {
       "id": "7528836388616613888",
@@ -44,6 +88,20 @@
       "firstSeen": "2026-11-28",
       "source": "search",
       "link": "https://www.linkedin.com/posts/valewood-recycling_m4corridor-wiltshire-bristol-activity-7528370105655681024-GRYX"
+    },
+    {
+      "id": "7526905568436043776",
+      "headline": "Clearing waste in tight spaces with CSG | Jack Wright ...",
+      "snippet": "We're here when you need us for sale compliant waste disposal. ... IT equipment that no one's quite got round to dealing with. And it isn't ...",
+      "kind": "For sale",
+      "region": "Unspecified",
+      "qty": null,
+      "models": [],
+      "price": null,
+      "posted": "2026-11-13",
+      "firstSeen": "2026-12-12",
+      "source": "search",
+      "link": "https://www.linkedin.com/posts/jack-wright-2272a9146_wasteremoval-constructionwaste-sitewastemanagement-activity-7526905568436043776-1S69"
     },
     {
       "id": "7526186320017158144",
@@ -86,6 +144,20 @@
       "firstSeen": "2026-11-26",
       "source": "search",
       "link": "https://www.linkedin.com/posts/redeploy-technology-asset-clearance_office-clearance-for-landlords-london-activity-7525860331470884865-PgCW"
+    },
+    {
+      "id": "7525411647222476800",
+      "headline": "... for Sale — When an Asset Stops Being “Held for Use” Continuing my IPSAS ...",
+      "snippet": "... for Sale — When an Asset Stops Being “Held for Use” Continuing my IPSAS ... IT equipment A designated facility 3️⃣ Who controls how and for what ...",
+      "kind": "For sale",
+      "region": "Unspecified",
+      "qty": null,
+      "models": [],
+      "price": null,
+      "posted": "2026-11-09",
+      "firstSeen": "2026-12-12",
+      "source": "search",
+      "link": "https://www.linkedin.com/posts/accounts-1_ipsas-ipsas32-publicsectoraccounting-activity-7525411647222476800-QyoO"
     },
     {
       "id": "7524470455403986944",
