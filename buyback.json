@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12 20:53 UTC",
+  "updated": "2026-12-13 20:03 UTC",
   "status": "ok",
   "provider": "serpapi",
   "items": [
@@ -246,7 +246,7 @@
     {
       "id": "7518566810179231744",
       "headline": "E-Waste Management for a Greener Future with INDUXIT ...",
-      "snippet": "Looking for a trusted partner to manage IT asset disposal across all your locations? ... Drop a in the comments if your company has a solid IT disposal policy.",
+      "snippet": "... IT equipment and reduce unnecessary waste. ✓ Secure Data ... Looking for a trusted partner to manage IT asset disposal across all your locations?",
       "kind": "Needs disposal",
       "region": "Unspecified",
       "qty": null,
@@ -326,34 +326,6 @@
       "firstSeen": "2026-11-24",
       "source": "search",
       "link": "https://www.linkedin.com/posts/the-host-broker-the-msp-broker_the-msp-finance-flywheel-for-sale-ready-businesses-activity-7516532117825060865-AVwA"
-    },
-    {
-      "id": "7516242818118492160",
-      "headline": "Reduce E-Waste, Boost Social Impact with REvivED Tech ...",
-      "snippet": "... looking for a more responsible way to manage ... dispose of our redundant IT?\" It should be: \"What ... devices for struggling schools and Veterans IT Centres across ...",
-      "kind": "Needs disposal",
-      "region": "Unspecified",
-      "qty": null,
-      "models": [],
-      "price": null,
-      "posted": "2026-10-14",
-      "firstSeen": "2026-11-26",
-      "source": "search",
-      "link": "https://www.linkedin.com/posts/simon-priest-87372a58_revivedtech-circulareconomy-itad-activity-7516242818118492160-eYSY"
-    },
-    {
-      "id": "7516132574356951040",
-      "headline": "ILM Highland - Carousel",
-      "snippet": "... IT equipment ... Actually putting practical processes in place is another ♻️ Looking for a more practical approach to electrical recycling for your business?",
-      "kind": "Needs disposal",
-      "region": "Unspecified",
-      "qty": null,
-      "models": [],
-      "price": null,
-      "posted": "2026-10-14",
-      "firstSeen": "2026-12-09",
-      "source": "search",
-      "link": "https://www.linkedin.com/posts/ilm-highland_is-unused-tech-taking-up-valuable-space-in-activity-7516132574356951040-f_lF"
     }
   ]
 }
