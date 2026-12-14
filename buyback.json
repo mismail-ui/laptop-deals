@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13 20:03 UTC",
+  "updated": "2026-12-14 22:55 UTC",
   "status": "ok",
   "provider": "serpapi",
   "items": [
@@ -88,6 +88,20 @@
       "firstSeen": "2026-11-28",
       "source": "search",
       "link": "https://www.linkedin.com/posts/valewood-recycling_m4corridor-wiltshire-bristol-activity-7528370105655681024-GRYX"
+    },
+    {
+      "id": "7528014880335917056",
+      "headline": "Seddon Homes submits 20 new homes in Burnley",
+      "snippet": "... IT equipment, ensuring the young people can continue gaining valuable ... Of the 39 plots released for sale so far, 31 have now been occupied or ...",
+      "kind": "For sale",
+      "region": "Unspecified",
+      "qty": null,
+      "models": [],
+      "price": null,
+      "posted": "2026-11-16",
+      "firstSeen": "2026-12-14",
+      "source": "search",
+      "link": "https://www.linkedin.com/posts/michael-jefferson-93a0265a_burnley-lancashire-newhomes-activity-7528014880335917056-SsMe"
     },
     {
       "id": "7526905568436043776",
@@ -298,34 +312,6 @@
       "firstSeen": "2026-11-24",
       "source": "search",
       "link": "https://www.linkedin.com/posts/the-junk-pros-corp_thejunkpros-officecleanout-officedecommissioning-activity-7516679596285575169-38rt"
-    },
-    {
-      "id": "7516430256958914562",
-      "headline": "Centerprise International ADISA ICT Asset Recovery ...",
-      "snippet": "For organisations retiring IT equipment, this provides independent assurance ... for sale, and how audit-ready reporting turns resale into a controlled ...",
-      "kind": "For sale",
-      "region": "Unspecified",
-      "qty": null,
-      "models": [],
-      "price": null,
-      "posted": "2026-10-15",
-      "firstSeen": "2026-11-24",
-      "source": "search",
-      "link": "https://www.linkedin.com/posts/cilifecycle_cilifecycle-centerpriseinternational-adisa-activity-7516430256958914562-7cpT"
-    },
-    {
-      "id": "7516532117825060865",
-      "headline": "The MSP Finance Flywheel for Sale Ready Businesses",
-      "snippet": "The MSP Finance Flywheel ... IT Equipment Plant & Machinery Vehicles Accumulated Depreciation The ...",
-      "kind": "For sale",
-      "region": "Unspecified",
-      "qty": null,
-      "models": [],
-      "price": null,
-      "posted": "2026-10-15",
-      "firstSeen": "2026-11-24",
-      "source": "search",
-      "link": "https://www.linkedin.com/posts/the-host-broker-the-msp-broker_the-msp-finance-flywheel-for-sale-ready-businesses-activity-7516532117825060865-AVwA"
     }
   ]
 }
