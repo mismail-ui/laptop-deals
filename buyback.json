@@ -1,8 +1,22 @@
 {
-  "updated": "2026-12-14 22:55 UTC",
+  "updated": "2026-12-16 01:21 UTC",
   "status": "ok",
   "provider": "serpapi",
   "items": [
+    {
+      "id": "7535357495880495104",
+      "headline": "Office Clearance and IT Upgrade Services for 2027",
+      "snippet": "Office Clearance and IT Upgrade Services for 2027 ... Ecoaera can help with everything from smaller collections of unwanted laptops to larger clearances involving ...",
+      "kind": "For sale",
+      "region": "Unspecified",
+      "qty": null,
+      "models": [],
+      "price": null,
+      "posted": "2026-12-06",
+      "firstSeen": "2026-12-16",
+      "source": "search",
+      "link": "https://www.linkedin.com/posts/ecoaerauk_itrecycling-itad-datadestruction-activity-7535357495880495104-jgk3"
+    },
     {
       "id": "7534562736006004736",
       "headline": "UK Biotech Company IP & Assets for Sale",
@@ -62,6 +76,20 @@
       "link": "https://www.linkedin.com/posts/michosch_we-asked-7-canadian-cybersecurity-experts-activity-7533166658576637952-cWes"
     },
     {
+      "id": "7530996975635197953",
+      "headline": "If you're reviewing suppliers for 2026 or looking for a trusted ITAD ...",
+      "snippet": "If you're reviewing suppliers for 2026 or looking for a trusted ITAD ... dispose of their equipment securely, sustainably and with a full audit trail.",
+      "kind": "Needs disposal",
+      "region": "Unspecified",
+      "qty": null,
+      "models": [],
+      "price": null,
+      "posted": "2026-11-24",
+      "firstSeen": "2026-12-16",
+      "source": "search",
+      "link": "https://www.linkedin.com/posts/kate-casey-b8b30125_planning-an-it-refresh-or-clearing-redundant-activity-7530996975635197953-Sb_J"
+    },
+    {
       "id": "7528836388616613888",
       "headline": "Looking for recommendations – IT Equipment Disposal & Recycling I'm looking to connect with companies special…",
       "snippet": "Looking for recommendations – IT Equipment Disposal & Recycling I'm looking to connect with companies specialising in the secure and environmentally ...",
@@ -102,6 +130,20 @@
       "firstSeen": "2026-12-14",
       "source": "search",
       "link": "https://www.linkedin.com/posts/michael-jefferson-93a0265a_burnley-lancashire-newhomes-activity-7528014880335917056-SsMe"
+    },
+    {
+      "id": "7528044171711078400",
+      "headline": "Premier Group Recycling Offers Office Clearance and ...",
+      "snippet": "Planning an office clearance? Here are the six questions we get asked ... laptops, desktops, and servers ready for secure processing By choosing ...",
+      "kind": "For sale",
+      "region": "Unspecified",
+      "qty": null,
+      "models": [],
+      "price": null,
+      "posted": "2026-11-16",
+      "firstSeen": "2026-12-16",
+      "source": "search",
+      "link": "https://www.linkedin.com/posts/premier-group-recycling_officeclearance-recycling-facilitiesmanagement-activity-7528044171711078400-HUAn"
     },
     {
       "id": "7526905568436043776",
@@ -260,7 +302,7 @@
     {
       "id": "7518566810179231744",
       "headline": "E-Waste Management for a Greener Future with INDUXIT ...",
-      "snippet": "... IT equipment and reduce unnecessary waste. ✓ Secure Data ... Looking for a trusted partner to manage IT asset disposal across all your locations?",
+      "snippet": "Looking for a trusted partner to manage IT asset disposal across all your locations? ... Drop a in the comments if your company has a solid IT disposal policy.",
       "kind": "Needs disposal",
       "region": "Unspecified",
       "qty": null,
@@ -298,20 +340,6 @@
       "firstSeen": "2026-12-01",
       "source": "search",
       "link": "https://www.linkedin.com/posts/j-brand-ltd_what-happens-to-your-old-it-equipment-when-activity-7517867342350135297-PR1a"
-    },
-    {
-      "id": "7516679596285575169",
-      "headline": "Office Cleanout Planning: Key Considerations | The Junk Pros ...",
-      "snippet": "✓ IT equipment: Have computers, servers, and sensitive data been addressed? ... Here's the thing about office clearance: it isn't ... We built a 30-day office ...",
-      "kind": "For sale",
-      "region": "Unspecified",
-      "qty": null,
-      "models": [],
-      "price": null,
-      "posted": "2026-10-16",
-      "firstSeen": "2026-11-24",
-      "source": "search",
-      "link": "https://www.linkedin.com/posts/the-junk-pros-corp_thejunkpros-officecleanout-officedecommissioning-activity-7516679596285575169-38rt"
     }
   ]
 }
