@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17 11:46 UTC",
+  "updated": "2026-12-17 21:20 UTC",
   "status": "ok",
   "provider": "serpapi",
   "items": [
@@ -74,6 +74,20 @@
       "firstSeen": "2026-12-12",
       "source": "search",
       "link": "https://www.linkedin.com/posts/techfident_businesstechnology-itprocurement-ukbusiness-activity-7533440370098229249-p10L"
+    },
+    {
+      "id": "7533485294822572032",
+      "headline": "Monika Musiałowska Returns as Device Europe Client ...",
+      "snippet": "... IT equipment. Circular IT, responsible reuse, secure ITAD and recycling are ... If you're looking for an ITAD partner operating at the highest global standards, ...",
+      "kind": "Needs disposal",
+      "region": "Unspecified",
+      "qty": null,
+      "models": [],
+      "price": null,
+      "posted": "2026-12-01",
+      "firstSeen": "2026-12-17",
+      "source": "search",
+      "link": "https://www.linkedin.com/posts/device-europe_welcomeback-clientsuccess-customercare-activity-7533485294822572032-jYjE"
     },
     {
       "id": "7533166658576637952",
@@ -273,8 +287,8 @@
     },
     {
       "id": "7522948373553803264",
-      "headline": "Recommendations Wanted – IT Asset Disposal / Recycling (WEEE) We're looking to clear a substantial quantity o…",
-      "snippet": "Recommendations Wanted – IT Asset Disposal / Recycling (WEEE) We're looking to clear a substantial quantity of redundant IT equipment accumulated over the ...",
+      "headline": "... any recommendations!",
+      "snippet": "... any recommendations! #ITAssetDisposal #ITAD #WEEE #ITRecycling ... Close menu. I would suggest contacting any of these companies Vyta n2s Rapid IT Lifecycle Asset ...",
       "kind": "Needs disposal",
       "region": "Unspecified",
       "qty": null,
