@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-17 16:16 UTC",
+  "updated": "2026-12-17 20:56 UTC",
   "uk": [
+    {
+      "model": "Acer Nitro V17 ANV17-41 Gaming Laptop: Ryzen 7, 5070, 16GB, 1TB 17.3 inch Ful…",
+      "retailer": "Amazon",
+      "price": 1350,
+      "was": null,
+      "cat": "Gaming",
+      "cpu": "Ryzen 7",
+      "ram": "16GB",
+      "storage": "1TB",
+      "screen": "17.3\"",
+      "gpu": "—",
+      "battery": "—",
+      "weight": "—",
+      "img": "https://images.hotukdeals.com/threads/raw/YoDvf/5067931_1/re/320x320/qt/55/5067931_1.jpg",
+      "link": "https://www.hotukdeals.com/deals/acer-nitro-v17-anv17-41-gaming-laptop-ryzen-7-5070-16gb-1tb-173-inch-full-hd-144hz-5067931?utm_source=rss&utm_medium=rss&utm_campaign=group-laptop&utm_content=acer-nitro-v17-anv17-41-gaming-laptop-ryzen-7-5070-16gb-1tb-173-inch-full-hd-144hz-5067931",
+      "note": "From Amazon feed — confirm spec on retailer site"
+    },
     {
       "model": "LENOVO Chromebook Plus 14\" - MediaTek Kompanio Ultra 910, 128 GB",
       "retailer": "Currys",
@@ -180,7 +197,7 @@
       "cpu": "MediaTek Kompanio 540",
       "ram": "4GB",
       "storage": "64GB eMMC",
-      "screen": "—",
+      "screen": "14\"",
       "gpu": "—",
       "battery": "—",
       "weight": "—",
@@ -391,23 +408,6 @@
       "img": "https://images.hotukdeals.com/threads/raw/sDClx/5060710_1/re/320x320/qt/55/5060710_1.jpg",
       "link": "https://www.hotukdeals.com/deals/apple-macbook-neo-13-inch-laptop-2026-a18-pro-8gb-256gb-ssd-indigo-delayed-dispatch-5060710?utm_source=rss&utm_medium=rss&utm_campaign=group-laptop&utm_content=apple-macbook-neo-13-inch-laptop-2026-a18-pro-8gb-256gb-ssd-indigo-delayed-dispatch-5060710",
       "note": "From Frasers feed — confirm spec on retailer site"
-    },
-    {
-      "model": "Acer Aspire Spin ASP14-61N Laptop - AMD Ryzen AI 5 330, 16GB, 512GB , UMA, 14…",
-      "retailer": "Very",
-      "price": 584,
-      "was": null,
-      "cat": "Windows laptop",
-      "cpu": "Ryzen AI 5 330",
-      "ram": "16GB",
-      "storage": "512GB",
-      "screen": "14\"",
-      "gpu": "—",
-      "battery": "—",
-      "weight": "—",
-      "img": "https://images.hotukdeals.com/threads/raw/LwjYe/5060355_1/re/320x320/qt/55/5060355_1.jpg",
-      "link": "https://www.hotukdeals.com/deals/acer-aspire-spin-asp14-61n-amd-ryzen-ai-5-330-16gb-512gb-uma-14-wuxga-ips-120hz-touch-windows-11-silver-with-code-5060355?utm_source=rss&utm_medium=rss&utm_campaign=group-laptop&utm_content=acer-aspire-spin-asp14-61n-amd-ryzen-ai-5-330-16gb-512gb-uma-14-wuxga-ips-120hz-touch-windows-11-silver-with-code-5060355",
-      "note": "From Very feed — confirm spec on retailer site"
     }
   ],
   "us": [
@@ -570,7 +570,7 @@
       "price": 550,
       "was": null,
       "cat": "Windows laptop",
-      "cpu": "Intel Core i3",
+      "cpu": "Intel Core 3",
       "ram": "—",
       "storage": "—",
       "screen": "15.3\" 2K Touch",
