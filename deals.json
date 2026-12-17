@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16 22:53 UTC",
+  "updated": "2026-12-17 02:59 UTC",
   "uk": [
     {
       "model": "Apple MacBook Air 13-inch Laptop M5 chip with 10-core CPU and 10-core GPU",
@@ -146,7 +146,7 @@
       "cpu": "Intel Core 3 N355",
       "ram": "8GB",
       "storage": "256GB",
-      "screen": "15.6\" Chromebook",
+      "screen": "15.6\"",
       "gpu": "—",
       "battery": "—",
       "weight": "—",
@@ -163,7 +163,7 @@
       "cpu": "MediaTek Kompanio 540",
       "ram": "4GB",
       "storage": "64GB",
-      "screen": "14\" Chromebook",
+      "screen": "14\"",
       "gpu": "—",
       "battery": "—",
       "weight": "—",
@@ -468,7 +468,7 @@
       "price": 2032,
       "was": null,
       "cat": "Gaming",
-      "cpu": "Intel Core Ultra 7 255HX",
+      "cpu": "Intel Ultra 7 255HX",
       "ram": "—",
       "storage": "—",
       "screen": "15.1\"",
