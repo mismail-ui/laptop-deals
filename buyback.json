@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16 23:28 UTC",
+  "updated": "2026-12-17 11:46 UTC",
   "status": "ok",
   "provider": "serpapi",
   "items": [
@@ -32,6 +32,20 @@
       "firstSeen": "2026-12-12",
       "source": "search",
       "link": "https://www.linkedin.com/posts/bpi-asset-advisory-ltd_business-sale-project-leaven-ip-assets-activity-7534562736006004736--A5f"
+    },
+    {
+      "id": "7534216794618920960",
+      "headline": "... waste, circuit boards and redundant IT equipment we process at Console Point Ltd.",
+      "snippet": "... waste, circuit boards and redundant IT equipment we process at Console Point Ltd. Can anyone recommend any independent WEEE recyclers, ITAD companies or ...",
+      "kind": "Needs disposal",
+      "region": "Unspecified",
+      "qty": null,
+      "models": [],
+      "price": null,
+      "posted": "2026-12-03",
+      "firstSeen": "2026-12-17",
+      "source": "search",
+      "link": "https://www.linkedin.com/posts/daniel-laws-69832929b_weee-itad-electronicsrecycling-activity-7534216794618920960-J2wF"
     },
     {
       "id": "7533638383147950080",
@@ -74,6 +88,20 @@
       "firstSeen": "2026-12-12",
       "source": "search",
       "link": "https://www.linkedin.com/posts/michosch_we-asked-7-canadian-cybersecurity-experts-activity-7533166658576637952-cWes"
+    },
+    {
+      "id": "7531358241805484032",
+      "headline": "#weareatl #challengeyouritad | Daniel Smith",
+      "snippet": "Could you account for every device in your last IT disposal collection? Actionable recommendations for building a secure, compliant, and profitable ITAD ...",
+      "kind": "Needs disposal",
+      "region": "Unspecified",
+      "qty": null,
+      "models": [],
+      "price": null,
+      "posted": "2026-11-25",
+      "firstSeen": "2026-12-17",
+      "source": "search",
+      "link": "https://www.linkedin.com/posts/daniel-smith-abb4414_weareatl-challengeyouritad-activity-7531358241805484032-mn89"
     },
     {
       "id": "7530996975635197953",
@@ -245,8 +273,8 @@
     },
     {
       "id": "7522948373553803264",
-      "headline": "... any recommendations!",
-      "snippet": "... any recommendations! #ITAssetDisposal #ITAD #WEEE #ITRecycling ... Close menu. I would suggest contacting any of these companies Vyta n2s Rapid IT Lifecycle Asset ...",
+      "headline": "Recommendations Wanted – IT Asset Disposal / Recycling (WEEE) We're looking to clear a substantial quantity o…",
+      "snippet": "Recommendations Wanted – IT Asset Disposal / Recycling (WEEE) We're looking to clear a substantial quantity of redundant IT equipment accumulated over the ...",
       "kind": "Needs disposal",
       "region": "Unspecified",
       "qty": null,
