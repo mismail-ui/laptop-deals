@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18 21:14 UTC",
+  "updated": "2026-12-19 10:52 UTC",
   "status": "ok",
   "provider": "serpapi",
   "items": [
@@ -438,20 +438,6 @@
       "firstSeen": "2026-12-18",
       "source": "search",
       "link": "https://www.linkedin.com/posts/devon-contract-waste_internationalewasteday-ewaste-circulareconomy-activity-7518688681147412482-10k9"
-    },
-    {
-      "id": "7518239152568700928",
-      "headline": "Lowe & Oliver Partners with J Brand for Secure IT Asset Disposal",
-      "snippet": "... redundant IT equipment. With data protection ... Looking for a reliable ITAD and e-waste disposal partner? ... recommend the most energy efficient means ...",
-      "kind": "Needs disposal",
-      "region": "Unspecified",
-      "qty": null,
-      "models": [],
-      "price": null,
-      "posted": "2026-10-20",
-      "firstSeen": "2026-11-27",
-      "source": "search",
-      "link": "https://www.linkedin.com/posts/lowe-oliver_lowe-oliver-is-pleased-to-be-working-with-activity-7518239152568700928-GKTB"
     }
   ]
 }
