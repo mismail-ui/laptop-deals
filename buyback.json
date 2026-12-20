@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19 20:21 UTC",
+  "updated": "2026-12-20 10:55 UTC",
   "status": "ok",
   "provider": "serpapi",
   "items": [
@@ -410,34 +410,6 @@
       "firstSeen": "2026-11-24",
       "source": "search",
       "link": "https://www.linkedin.com/posts/bishops-move_clearance-item-by-item-activity-7519005889228349440-ysqL"
-    },
-    {
-      "id": "7518566810179231744",
-      "headline": "E-Waste Management for a Greener Future with INDUXIT ...",
-      "snippet": "... IT equipment and reduce unnecessary waste. ✓ Secure Data ... Looking for a trusted partner to manage IT asset disposal across all your locations?",
-      "kind": "Needs disposal",
-      "region": "Unspecified",
-      "qty": null,
-      "models": [],
-      "price": null,
-      "posted": "2026-10-21",
-      "firstSeen": "2026-11-24",
-      "source": "search",
-      "link": "https://www.linkedin.com/posts/himanshu-reddy-pm_induxitllp-ewastemanagement-sustainability-activity-7518566810179231744-sdiA"
-    },
-    {
-      "id": "7518688681147412482",
-      "headline": "EDF Donates IT Equipment to Dartmoor Zoological Society",
-      "snippet": "With ReTech by DCW, you can dispose of unwanted devices securely, sustainably and with a real positive impact. ... ♻️ Looking for a better way to manage your ...",
-      "kind": "Needs disposal",
-      "region": "Unspecified",
-      "qty": null,
-      "models": [],
-      "price": null,
-      "posted": "2026-10-21",
-      "firstSeen": "2026-12-18",
-      "source": "search",
-      "link": "https://www.linkedin.com/posts/devon-contract-waste_internationalewasteday-ewaste-circulareconomy-activity-7518688681147412482-10k9"
     }
   ]
 }
