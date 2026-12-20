@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20 00:28 UTC",
+  "updated": "2026-12-20 05:53 UTC",
   "uk": [
     {
       "model": "Apple 14\" MacBook Pro, M6, 16GB RAM, 12 Core GPU, 1TB - [2026] - Silver / Spa…",
@@ -160,7 +160,7 @@
       "price": 2160,
       "was": null,
       "cat": "Gaming",
-      "cpu": "Intel U9 275HX",
+      "cpu": "Intel Core Ultra 9 275HX",
       "ram": "32GB",
       "storage": "2TB",
       "screen": "—",
@@ -299,7 +299,7 @@
       "cpu": "MediaTek Kompanio 540",
       "ram": "4GB",
       "storage": "64GB eMMC",
-      "screen": "—",
+      "screen": "14\"",
       "gpu": "—",
       "battery": "—",
       "weight": "—",
@@ -519,7 +519,7 @@
       "price": 250,
       "was": null,
       "cat": "Windows laptop",
-      "cpu": "Intel Celeron N150",
+      "cpu": "Intel Atom N150",
       "ram": "—",
       "storage": "—",
       "screen": "15.6\"",
@@ -570,7 +570,7 @@
       "price": 2032,
       "was": null,
       "cat": "Gaming",
-      "cpu": "Intel Ultra 7 255HX",
+      "cpu": "Intel Core Ultra 7 255HX",
       "ram": "—",
       "storage": "—",
       "screen": "15.1\"",
