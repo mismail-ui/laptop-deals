@@ -1,8 +1,22 @@
 {
-  "updated": "2026-12-20 20:36 UTC",
+  "updated": "2026-12-21 13:13 UTC",
   "status": "ok",
   "provider": "serpapi",
   "items": [
+    {
+      "id": "7538470193975427072",
+      "headline": "IT Dispatch Engineers Wanted UK Ireland Netherlands ...",
+      "snippet": "Troubleshoot manufacturing, shop-floor and lab IT equipment. Configure ... looking for a skilled Deskside Support Technician to join our team in Ireland.",
+      "kind": "ITAD / buyer advert",
+      "region": "UK",
+      "qty": null,
+      "models": [],
+      "price": null,
+      "posted": "2026-12-15",
+      "firstSeen": "2026-12-21",
+      "source": "search",
+      "link": "https://www.linkedin.com/posts/asha-rani-81992982_hiring-itdispatch-euc-activity-7538470193975427072-Qu7a"
+    },
     {
       "id": "7535357495880495104",
       "headline": "Office Clearance and IT Upgrade Services for 2027",
@@ -396,20 +410,6 @@
       "firstSeen": "2026-11-18",
       "source": "search",
       "link": "https://www.linkedin.com/posts/centerprise-international_cilifecycle-centerpriseinternational-itad-activity-7519336896553050112-nN9J"
-    },
-    {
-      "id": "7519005889228349440",
-      "headline": "Zero Landfill Office Clearance with Planned Sustainability",
-      "snippet": "At Bishop's Move, we believe a professional office clearance should benefit more than just your bottom line. ... IT equipment are diverted to our local charity ...",
-      "kind": "For sale",
-      "region": "Unspecified",
-      "qty": null,
-      "models": [],
-      "price": null,
-      "posted": "2026-10-22",
-      "firstSeen": "2026-11-24",
-      "source": "search",
-      "link": "https://www.linkedin.com/posts/bishops-move_clearance-item-by-item-activity-7519005889228349440-ysqL"
     }
   ]
 }
