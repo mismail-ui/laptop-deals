@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22 12:49 UTC",
+  "updated": "2026-12-22 22:10 UTC",
   "status": "ok",
   "provider": "serpapi",
   "items": [
@@ -16,6 +16,20 @@
       "firstSeen": "2026-12-21",
       "source": "search",
       "link": "https://www.linkedin.com/posts/asha-rani-81992982_hiring-itdispatch-euc-activity-7538470193975427072-Qu7a"
+    },
+    {
+      "id": "7536761737300164609",
+      "headline": "Home Care Business Assets for Sale in Northwest England",
+      "snippet": "... IT Equipment. • Turnover for year-end 31 August 2022: £396915. • Turnover ... Home Care Business Assets for Sale in Northwest England. View organization ...",
+      "kind": "For sale",
+      "region": "UK",
+      "qty": null,
+      "models": [],
+      "price": "£396915",
+      "posted": "2026-12-10",
+      "firstSeen": "2026-12-22",
+      "source": "search",
+      "link": "https://www.linkedin.com/posts/john-pye-%26-sons---corporate-asset-management_by-order-of-the-directors-pending-the-appointment-activity-7536761737300164609-xfpO"
     },
     {
       "id": "7535357495880495104",
