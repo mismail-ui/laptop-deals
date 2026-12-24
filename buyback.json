@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23 21:59 UTC",
+  "updated": "2026-12-24 12:37 UTC",
   "status": "ok",
   "provider": "serpapi",
   "items": [
@@ -270,6 +270,20 @@
       "firstSeen": "2026-12-16",
       "source": "search",
       "link": "https://www.linkedin.com/posts/premier-group-recycling_officeclearance-recycling-facilitiesmanagement-activity-7528044171711078400-HUAn"
+    },
+    {
+      "id": "7528131880655941633",
+      "headline": "Landau Holdings Limited Assets for Sale | Andrew Baitson ...",
+      "snippet": "... for sale by auction on 7 December 2026 : Auction House Hull and East ... IT Equipment • Plant & Machinery • Stock • Work in Progress/Order Book ...",
+      "kind": "For sale",
+      "region": "Unspecified",
+      "qty": null,
+      "models": [],
+      "price": null,
+      "posted": "2026-11-16",
+      "firstSeen": "2026-12-24",
+      "source": "search",
+      "link": "https://www.linkedin.com/posts/andrew-baitson-64150519_landau-holdings-limited-the-end-of-an-era-activity-7528131880655941633-bFgK"
     },
     {
       "id": "7526905568436043776",
