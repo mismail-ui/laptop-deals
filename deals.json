@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25 17:02 UTC",
+  "updated": "2026-12-25 22:28 UTC",
   "uk": [
     {
       "model": "DELL XPS 13 DX13260 13.4\" Laptop - Intel Core 5, 16 GB RAM, 512 GB SSD, Silver",
@@ -61,7 +61,7 @@
       "cpu": "MediaTek",
       "ram": "4GB",
       "storage": "128GB",
-      "screen": "14\" HD (1366×768)",
+      "screen": "14\" HD",
       "gpu": "—",
       "battery": "—",
       "weight": "—",
@@ -296,7 +296,7 @@
       "price": 1500,
       "was": null,
       "cat": "Mac",
-      "cpu": "Apple M5 (10-Core)",
+      "cpu": "Apple M5",
       "ram": "16GB",
       "storage": "1TB",
       "screen": "—",
@@ -485,7 +485,7 @@
       "price": 449,
       "was": null,
       "cat": "Windows laptop",
-      "cpu": "Intel Core i5 (13th Gen)",
+      "cpu": "Intel Core i5-13th Gen",
       "ram": "8GB",
       "storage": "—",
       "screen": "15.6\"",
