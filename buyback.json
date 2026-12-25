@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24 22:03 UTC",
+  "updated": "2026-12-25 12:23 UTC",
   "status": "ok",
   "provider": "serpapi",
   "items": [
@@ -410,20 +410,6 @@
       "firstSeen": "2026-11-19",
       "source": "search",
       "link": "https://www.linkedin.com/posts/mark-bricknell_itassetdisposal-itad-weee-activity-7522948373553803264-ZvgS"
-    },
-    {
-      "id": "7520529143373996035",
-      "headline": "Clear Redundant IT Assets for Year-End Value Recovery",
-      "snippet": "Got redundant IT equipment? Vortex Circular Solutions, we help businesses recover value from their surplus technology through reuse, refurbishment and ...",
-      "kind": "For sale",
-      "region": "Unspecified",
-      "qty": null,
-      "models": [],
-      "price": null,
-      "posted": "2026-10-26",
-      "firstSeen": "2026-12-09",
-      "source": "search",
-      "link": "https://www.linkedin.com/posts/vortex-circular-solutions_circulareconomy-itad-valuerecovery-activity-7520529143373996035-Yfbf"
     }
   ]
 }
