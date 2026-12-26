@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-25 22:28 UTC",
+  "updated": "2026-12-26 02:45 UTC",
   "uk": [
+    {
+      "model": "Netac NV3000 2TB NVMe SSD PCIe 3.0 M.2 2280mm Internal Solid State Drive up t…",
+      "retailer": "AWD-IT",
+      "price": 204,
+      "was": null,
+      "cat": "Windows laptop",
+      "cpu": "—",
+      "ram": "—",
+      "storage": "2TB",
+      "screen": "—",
+      "gpu": "—",
+      "battery": "—",
+      "weight": "—",
+      "img": "https://images.hotukdeals.com/threads/raw/Od3DR/5074196_1/re/320x320/qt/55/5074196_1.jpg",
+      "link": "https://www.hotukdeals.com/deals/netac-nv3000-2tb-nvme-ssd-pcie-30-m2-2280mm-internal-solid-state-drive-up-to-3100mbs-high-performance-for-pc-notebook-5074196?utm_source=rss&utm_medium=rss&utm_campaign=group-laptop&utm_content=netac-nv3000-2tb-nvme-ssd-pcie-30-m2-2280mm-internal-solid-state-drive-up-to-3100mbs-high-performance-for-pc-notebook-5074196",
+      "note": "From AWD-IT feed — confirm spec on retailer site"
+    },
     {
       "model": "DELL XPS 13 DX13260 13.4\" Laptop - Intel Core 5, 16 GB RAM, 512 GB SSD, Silver",
       "retailer": "Currys",
@@ -333,7 +350,7 @@
       "cpu": "Intel Core Ultra 5 325",
       "ram": "16GB",
       "storage": "256GB",
-      "screen": "14\" QHD+ AMOLED",
+      "screen": "14\" QHD+ AMOLED 120Hz",
       "gpu": "—",
       "battery": "—",
       "weight": "—",
@@ -391,23 +408,6 @@
       "img": "https://images.hotukdeals.com/threads/raw/bOASc/5071427_1/re/320x320/qt/55/5071427_1.jpg",
       "link": "https://www.hotukdeals.com/deals/chromebook-14a-nm0001nax-laptop-mediatek-processor-8gb-ram-128gb-14-hd-meteor-silver-free-cc-5071427?utm_source=rss&utm_medium=rss&utm_campaign=group-laptop&utm_content=chromebook-14a-nm0001nax-laptop-mediatek-processor-8gb-ram-128gb-14-hd-meteor-silver-free-cc-5071427",
       "note": "From John Lewis & Partners feed — confirm spec on retailer site"
-    },
-    {
-      "model": "Samsung Galaxy Book4 Edge Snapdragon X X1-26-100 16GB RAM 256GB eUFS 15.6 Inc…",
-      "retailer": "Laptops Direct",
-      "price": 455,
-      "was": null,
-      "cat": "Windows laptop",
-      "cpu": "Snapdragon X X1",
-      "ram": "16GB",
-      "storage": "256GB",
-      "screen": "15.6\"",
-      "gpu": "—",
-      "battery": "—",
-      "weight": "—",
-      "img": "https://images.hotukdeals.com/threads/raw/CjXDK/5070941_1/re/320x320/qt/55/5070941_1.jpg",
-      "link": "https://www.hotukdeals.com/deals/samsung-galaxy-book4-edge-snapdragon-x-x1-26-100-16gb-ram-256gb-eufs-156-inch-windows-11-laptop-5070941?utm_source=rss&utm_medium=rss&utm_campaign=group-laptop&utm_content=samsung-galaxy-book4-edge-snapdragon-x-x1-26-100-16gb-ram-256gb-eufs-156-inch-windows-11-laptop-5070941",
-      "note": "From Laptops Direct feed — confirm spec on retailer site"
     }
   ],
   "us": [
@@ -485,7 +485,7 @@
       "price": 449,
       "was": null,
       "cat": "Windows laptop",
-      "cpu": "Intel Core i5-13th Gen",
+      "cpu": "Intel Core i5 (13th Gen)",
       "ram": "8GB",
       "storage": "—",
       "screen": "15.6\"",
@@ -706,7 +706,7 @@
       "price": 550,
       "was": null,
       "cat": "Windows laptop",
-      "cpu": "Intel Core",
+      "cpu": "Intel Core i3",
       "ram": "—",
       "storage": "—",
       "screen": "15.3\" 2K Touchscreen",
