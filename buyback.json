@@ -1,8 +1,22 @@
 {
-  "updated": "2026-12-26 20:58 UTC",
+  "updated": "2026-12-27 11:54 UTC",
   "status": "ok",
   "provider": "serpapi",
   "items": [
+    {
+      "id": "7539283398943707137",
+      "headline": "If your business generates electronic waste, redundant IT equipment ...",
+      "snippet": "If your business generates electronic waste, redundant IT equipment ... looking for a new recycling partner, reviewing your existing arrangements or ...",
+      "kind": "Needs disposal",
+      "region": "Unspecified",
+      "qty": null,
+      "models": [],
+      "price": null,
+      "posted": "2026-12-17",
+      "firstSeen": "2026-12-27",
+      "source": "search",
+      "link": "https://www.linkedin.com/posts/sar-recycling-limited_sarmetals-scotland-weee-activity-7539283398943707137-SusD"
+    },
     {
       "id": "7538470193975427072",
       "headline": "IT Dispatch Engineers Wanted UK Ireland Netherlands ...",
@@ -16,6 +30,34 @@
       "firstSeen": "2026-12-21",
       "source": "search",
       "link": "https://www.linkedin.com/posts/asha-rani-81992982_hiring-itdispatch-euc-activity-7538470193975427072-Qu7a"
+    },
+    {
+      "id": "7538529499110363136",
+      "headline": "CCTV Security Companies Wanted for Partnership",
+      "snippet": "We're looking to increase the volumes of electronic waste, circuit boards and redundant IT equipment we process at Console Point Ltd. Can anyone recommend ...",
+      "kind": "Needs disposal",
+      "region": "Unspecified",
+      "qty": null,
+      "models": [],
+      "price": null,
+      "posted": "2026-12-15",
+      "firstSeen": "2026-12-27",
+      "source": "search",
+      "link": "https://www.linkedin.com/posts/daniel-laws-69832929b_cctv-securityindustry-securitysystems-activity-7538529499110363136-nJkN"
+    },
+    {
+      "id": "7538513652921049089",
+      "headline": "Securely Dispose of Old School Computers and Protect ...",
+      "snippet": "... redundant IT equipment without disrupting day-to-day learning. Our services extend well beyond computers and laptops. We also collect interactive ...",
+      "kind": "ITAD / buyer advert",
+      "region": "Unspecified",
+      "qty": null,
+      "models": [],
+      "price": null,
+      "posted": "2026-12-15",
+      "firstSeen": "2026-12-27",
+      "source": "search",
+      "link": "https://www.linkedin.com/posts/concept-management-consulting-limited_education-safeguarding-dataprotection-activity-7538513652921049089-Q4FH"
     },
     {
       "id": "7537350520328581120",
@@ -58,6 +100,20 @@
       "firstSeen": "2026-12-26",
       "source": "search",
       "link": "https://www.linkedin.com/posts/it-dismantle-disposal-group_itassetdisposal-itad-datasecurity-activity-7536755073104736256-ZK-H"
+    },
+    {
+      "id": "7536099888602890240",
+      "headline": "Don't Bin Old Devices This Christmas, Recycle Them ...",
+      "snippet": "Report this post; Close menu. Looking for recommendations! A question for my ... redundant IT equipment we process at Console Point Ltd. Can anyone ...",
+      "kind": "Needs disposal",
+      "region": "Unspecified",
+      "qty": null,
+      "models": [],
+      "price": null,
+      "posted": "2026-12-08",
+      "firstSeen": "2026-12-27",
+      "source": "search",
+      "link": "https://www.linkedin.com/posts/steven-smith-uk_itrecycling-ewaste-christmas-activity-7536099888602890240-Vwpe"
     },
     {
       "id": "7535357495880495104",
@@ -119,7 +175,7 @@
     },
     {
       "id": "7534216794618920960",
-      "headline": "... waste, circuit boards and redundant IT equipment we process at Console Point Ltd.",
+      "headline": "Daniel Laws posted this",
       "snippet": "... waste, circuit boards and redundant IT equipment we process at Console Point Ltd. Can anyone recommend any independent WEEE recyclers, ITAD companies or ...",
       "kind": "Needs disposal",
       "region": "Unspecified",
@@ -427,8 +483,8 @@
     },
     {
       "id": "7522948373553803264",
-      "headline": "... any recommendations!",
-      "snippet": "... any recommendations! #ITAssetDisposal #ITAD #WEEE #ITRecycling ... Close menu. I would suggest contacting any of these companies Vyta n2s Rapid IT Lifecycle Asset ...",
+      "headline": "Recommendations Wanted – IT Asset Disposal / Recycling (WEEE) We're looking to clear a substantial quantity o…",
+      "snippet": "Recommendations Wanted – IT Asset Disposal / Recycling (WEEE) We're looking to clear a substantial quantity of redundant IT equipment accumulated over the ...",
       "kind": "Needs disposal",
       "region": "Unspecified",
       "qty": null,
