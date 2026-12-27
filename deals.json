@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27 06:51 UTC",
+  "updated": "2026-12-27 14:13 UTC",
   "uk": [
     {
       "model": "Lenovo IdeaPad Slim 5x Laptop, 13.3\" WQXGA 120Hz, Snapdragon X2 Plus, 16GB RA…",
@@ -217,7 +217,7 @@
       "screen": "17\"",
       "gpu": "—",
       "battery": "—",
-      "weight": "1.3kg",
+      "weight": "1.1kg",
       "img": "https://images.hotukdeals.com/threads/raw/GUykS/5073012_1/re/320x320/qt/55/5073012_1.jpg",
       "link": "https://www.hotukdeals.com/deals/lg-gram-pro-copilot-pc-intel-ultra-7-32gb-ram-1tb-ssd-17-inch-laptop-17z90u-gau88ann-5073012?utm_source=rss&utm_medium=rss&utm_campaign=group-laptop&utm_content=lg-gram-pro-copilot-pc-intel-ultra-7-32gb-ram-1tb-ssd-17-inch-laptop-17z90u-gau88ann-5073012",
       "note": "From Costco feed — confirm spec on retailer site"
@@ -723,7 +723,7 @@
       "price": 550,
       "was": null,
       "cat": "Windows laptop",
-      "cpu": "Intel Core 3",
+      "cpu": "—",
       "ram": "—",
       "storage": "—",
       "screen": "15.3\" 2K Touchscreen",
