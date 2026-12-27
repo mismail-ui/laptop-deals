@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27 14:13 UTC",
+  "updated": "2026-12-27 19:26 UTC",
   "uk": [
     {
       "model": "Lenovo IdeaPad Slim 5x Laptop, 13.3\" WQXGA 120Hz, Snapdragon X2 Plus, 16GB RA…",
@@ -217,7 +217,7 @@
       "screen": "17\"",
       "gpu": "—",
       "battery": "—",
-      "weight": "1.1kg",
+      "weight": "1kg",
       "img": "https://images.hotukdeals.com/threads/raw/GUykS/5073012_1/re/320x320/qt/55/5073012_1.jpg",
       "link": "https://www.hotukdeals.com/deals/lg-gram-pro-copilot-pc-intel-ultra-7-32gb-ram-1tb-ssd-17-inch-laptop-17z90u-gau88ann-5073012?utm_source=rss&utm_medium=rss&utm_campaign=group-laptop&utm_content=lg-gram-pro-copilot-pc-intel-ultra-7-32gb-ram-1tb-ssd-17-inch-laptop-17z90u-gau88ann-5073012",
       "note": "From Costco feed — confirm spec on retailer site"
@@ -412,6 +412,23 @@
   ],
   "us": [
     {
+      "model": "Samsung Galaxy Book6 Intel Core 5 14\" Laptop for $500 + free shipping",
+      "retailer": "Samsung",
+      "price": 500,
+      "was": null,
+      "cat": "Windows laptop",
+      "cpu": "Intel Core 5",
+      "ram": "—",
+      "storage": "—",
+      "screen": "14\"",
+      "gpu": "—",
+      "battery": "—",
+      "weight": "—",
+      "img": "https://d.dlnws.com/64599/1798384686-61givcgrovl.jpg?h=240&w=320",
+      "link": "https://www.dealnews.com/Samsung-Galaxy-Book6-Intel-Core-5-14-Laptop-for-500-free-shipping/22542459.html?iref=rss-c49",
+      "note": "From Samsung feed — confirm spec on retailer site"
+    },
+    {
       "model": "Lenovo Yoga 7a 16\" 2K LCD Touchscreen 2-in-1 Laptop for $850 + free shipping",
       "retailer": "Lenovo",
       "price": 850,
@@ -471,7 +488,7 @@
       "cpu": "Ryzen AI 9 465",
       "ram": "16GB",
       "storage": "—",
-      "screen": "16\" 2-in-1 Touch",
+      "screen": "16\" 2-in-1 Touchscreen",
       "gpu": "—",
       "battery": "—",
       "weight": "—",
@@ -520,8 +537,8 @@
       "was": null,
       "cat": "Windows laptop",
       "cpu": "Intel Core 3 N355",
-      "ram": "—",
-      "storage": "—",
+      "ram": "8GB",
+      "storage": "128GB SSD",
       "screen": "15.6\"",
       "gpu": "—",
       "battery": "—",
@@ -709,29 +726,12 @@
       "cpu": "Ryzen 5 15",
       "ram": "—",
       "storage": "—",
-      "screen": "15\" Touch",
+      "screen": "15\" Touchscreen",
       "gpu": "—",
       "battery": "—",
       "weight": "—",
       "img": "https://d.dlnws.com/64599/1797068712-product-trimmed.jpg?h=240&w=320",
       "link": "https://www.dealnews.com/Lenovo-Idea-Pad-Slim-3-Ryzen-5-15-Touch-Laptop-for-379-free-shipping/22492956.html?iref=rss-c49",
-      "note": "From Lenovo feed — confirm spec on retailer site"
-    },
-    {
-      "model": "Lenovo IdeaPad Slim 3i 15.3\" 2K Touchscreen Laptop for $550 + free shipping",
-      "retailer": "Lenovo",
-      "price": 550,
-      "was": null,
-      "cat": "Windows laptop",
-      "cpu": "—",
-      "ram": "—",
-      "storage": "—",
-      "screen": "15.3\" 2K Touchscreen",
-      "gpu": "—",
-      "battery": "—",
-      "weight": "—",
-      "img": "https://d.dlnws.com/64599/1790129167-draftworks_img_7p4sro84n3hv8oonfcl.jpeg?h=240&w=320",
-      "link": "https://www.dealnews.com/products/Lenovo/Lenovo-Idea-Pad-Slim-3-i-15-3-2-K-Touchscreen-Laptop/537283.html?iref=rss-c49",
       "note": "From Lenovo feed — confirm spec on retailer site"
     },
     {
