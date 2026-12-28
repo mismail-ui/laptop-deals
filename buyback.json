@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27 21:29 UTC",
+  "updated": "2026-12-28 14:32 UTC",
   "status": "ok",
   "provider": "serpapi",
   "items": [
@@ -382,6 +382,20 @@
       "firstSeen": "2026-12-24",
       "source": "search",
       "link": "https://www.linkedin.com/posts/andrew-baitson-64150519_landau-holdings-limited-the-end-of-an-era-activity-7528131880655941633-bFgK"
+    },
+    {
+      "id": "7528132099581739009",
+      "headline": "Landau Holdings Limited Assets for Sale | Gilbert Baitson ...",
+      "snippet": "Landau Holdings Limited Assets for Sale. View organization page for Gilbert ... IT Equipment • Plant & Machinery • Stock • Work in Progress/Order Book ...",
+      "kind": "For sale",
+      "region": "Unspecified",
+      "qty": null,
+      "models": [],
+      "price": null,
+      "posted": "2026-11-16",
+      "firstSeen": "2026-12-28",
+      "source": "search",
+      "link": "https://www.linkedin.com/posts/gilbert-baitson-llp_landau-holdings-limited-the-end-of-an-era-activity-7528132099581739009-eToj"
     },
     {
       "id": "7526905568436043776",
