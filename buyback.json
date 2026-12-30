@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29 22:44 UTC",
+  "updated": "2026-12-30 12:57 UTC",
   "status": "ok",
   "provider": "serpapi",
   "items": [
@@ -114,6 +114,20 @@
       "firstSeen": "2026-12-26",
       "source": "search",
       "link": "https://www.linkedin.com/posts/it-dismantle-disposal-group_itassetdisposal-itad-datasecurity-activity-7536755073104736256-ZK-H"
+    },
+    {
+      "id": "7536748201752768513",
+      "headline": "100 Apple iPods Get Second Life Through ITAD Services",
+      "snippet": "... for sale! We've got around 100 of these classic Apple iPods available ... IT equipment is handled and disposed of. That's where a professional ITAD ...",
+      "kind": "For sale",
+      "region": "Unspecified",
+      "qty": null,
+      "models": [],
+      "price": null,
+      "posted": "2026-12-10",
+      "firstSeen": "2026-12-30",
+      "source": "search",
+      "link": "https://www.linkedin.com/posts/markdewhurst1980_retrotech-apple-ipod-activity-7536748201752768513-bxDz"
     },
     {
       "id": "7536099888602890240",
