@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-31 00:19 UTC",
+  "updated": "2026-12-31 07:41 UTC",
   "uk": [
+    {
+      "model": "HP 15-fc0083na Laptop AMD Ryzen 5 8GB RAM 256GB SSD 15.6\" Full HD Jet Black (…",
+      "retailer": "John Lewis & Partners",
+      "price": 450,
+      "was": null,
+      "cat": "Windows laptop",
+      "cpu": "Ryzen 5 8GB",
+      "ram": "8GB",
+      "storage": "256GB",
+      "screen": "15.6\" FHD",
+      "gpu": "—",
+      "battery": "—",
+      "weight": "—",
+      "img": "https://images.hotukdeals.com/threads/raw/4756t/5078206_1/re/320x320/qt/55/5078206_1.jpg",
+      "link": "https://www.hotukdeals.com/deals/hp-15-fc0083na-laptop-amd-ryzen-5-8gb-ram-256gb-ssd-156-full-hd-jet-black-5078206?utm_source=rss&utm_medium=rss&utm_campaign=group-laptop&utm_content=hp-15-fc0083na-laptop-amd-ryzen-5-8gb-ram-256gb-ssd-156-full-hd-jet-black-5078206",
+      "note": "From John Lewis & Partners feed — confirm spec on retailer site"
+    },
     {
       "model": "Asus ProArt PX13 Convertible Laptop - 13.3in 3K OLED Touchscreen, AMD Ryzen A…",
       "retailer": "Very",
@@ -353,26 +370,9 @@
       "screen": "17\"",
       "gpu": "—",
       "battery": "—",
-      "weight": "1.1kg",
+      "weight": "1.3kg",
       "img": "https://images.hotukdeals.com/threads/raw/GUykS/5073012_1/re/320x320/qt/55/5073012_1.jpg",
       "link": "https://www.hotukdeals.com/deals/lg-gram-pro-copilot-pc-intel-ultra-7-32gb-ram-1tb-ssd-17-inch-laptop-17z90u-gau88ann-5073012?utm_source=rss&utm_medium=rss&utm_campaign=group-laptop&utm_content=lg-gram-pro-copilot-pc-intel-ultra-7-32gb-ram-1tb-ssd-17-inch-laptop-17z90u-gau88ann-5073012",
-      "note": "From Costco feed — confirm spec on retailer site"
-    },
-    {
-      "model": "LG Gram Pro, Intel Core Ultra 7, 16GB RAM, 1TB SSD, 16 Inch OLED, 2 in 1 Lapt…",
-      "retailer": "Costco",
-      "price": 1200,
-      "was": null,
-      "cat": "Premium / ultrabook",
-      "cpu": "Core Ultra 7",
-      "ram": "16GB",
-      "storage": "1TB",
-      "screen": "16\"",
-      "gpu": "—",
-      "battery": "—",
-      "weight": "—",
-      "img": "https://images.hotukdeals.com/threads/raw/Bnw9y/5073011_1/re/320x320/qt/55/5073011_1.jpg",
-      "link": "https://www.hotukdeals.com/deals/lg-gram-pro-intel-core-ultra-7-16gb-ram-1tb-ssd-16-inch-oled-2-in-1-laptop-16t95tp-kad78an-5073011?utm_source=rss&utm_medium=rss&utm_campaign=group-laptop&utm_content=lg-gram-pro-intel-core-ultra-7-16gb-ram-1tb-ssd-16-inch-oled-2-in-1-laptop-16t95tp-kad78an-5073011",
       "note": "From Costco feed — confirm spec on retailer site"
     },
     {
@@ -411,6 +411,23 @@
     }
   ],
   "us": [
+    {
+      "model": "HP OmniBook 5 Core 5 Series 3 14\" Laptop PC for $500 + free shipping",
+      "retailer": "HP",
+      "price": 500,
+      "was": null,
+      "cat": "Windows laptop",
+      "cpu": "Intel Core 5",
+      "ram": "—",
+      "storage": "—",
+      "screen": "14\"",
+      "gpu": "—",
+      "battery": "—",
+      "weight": "—",
+      "img": "https://d.dlnws.com/64599/1798676352-2035e585-c696-4a71-bcdb-48d8e6894390.webp?h=240&w=320",
+      "link": "https://www.dealnews.com/products/HP/HP-Omni-Book-5-Core-5-Series-3-14-Laptop-PC/578026.html?iref=rss-c49",
+      "note": "From HP feed — confirm spec on retailer site"
+    },
     {
       "model": "Lenovo IdeaPad Slim 3 Ryzen 5 125 15\" Touch Laptop for $379 + free shipping",
       "retailer": "Lenovo",
@@ -590,7 +607,7 @@
       "cpu": "Ryzen AI 7 445",
       "ram": "—",
       "storage": "—",
-      "screen": "14\" 2-in-1",
+      "screen": "14\"",
       "gpu": "—",
       "battery": "—",
       "weight": "—",
@@ -629,7 +646,7 @@
       "battery": "—",
       "weight": "—",
       "img": "https://d.dlnws.com/64599/1786328814-draftworks_img_msvle4koqspq4kikhpm.jpeg?h=240&w=320",
-      "link": "https://www.dealnews.com/products/Lenovo/Lenovo-Yoga-7-a-16-2-K-LCD-Touchscreen-2-in-1-Laptop/516305.html?iref=rss-c49",
+      "link": "https://www.dealnews.com/products/Lenovo/Lenovo-Yoga-7-a-16-2-K-Touch-2-in-1-Laptop/516305.html?iref=rss-c49",
       "note": "From Lenovo feed — confirm spec on retailer site"
     },
     {
@@ -658,7 +675,7 @@
       "cpu": "Core Ultra 5 16",
       "ram": "—",
       "storage": "—",
-      "screen": "16\" 2-in-1 Touch",
+      "screen": "16\" 2K Touch",
       "gpu": "—",
       "battery": "—",
       "weight": "—",
@@ -723,7 +740,7 @@
       "price": 300,
       "was": null,
       "cat": "Windows laptop",
-      "cpu": "Intel Celeron N355",
+      "cpu": "Intel Core 3 N355",
       "ram": "—",
       "storage": "—",
       "screen": "15.6\"",
@@ -733,23 +750,6 @@
       "img": "https://d.dlnws.com/64599/1797884636-71h8xhwlwpl.jpg?h=240&w=320",
       "link": "https://www.dealnews.com/Acer-Aspire-Go-15-Core-3-N355-15-6-Laptop-PC-for-300-free-shipping/22526723.html?iref=rss-c49",
       "note": "From Acer feed — confirm spec on retailer site"
-    },
-    {
-      "model": "Dell Holiday Laptop Deals: Up to 40% off + free shipping",
-      "retailer": "Dell",
-      "price": null,
-      "was": null,
-      "cat": "Windows laptop",
-      "cpu": "—",
-      "ram": "—",
-      "storage": "—",
-      "screen": "—",
-      "gpu": "—",
-      "battery": "—",
-      "weight": "—",
-      "img": "https://d.dlnws.com/64599/1796677243-prod-11177050-notebook-pv15250-black-480x310-dl12wsk4-original.avif?h=240&w=320",
-      "link": "https://www.dealnews.com/Dell-Holiday-Laptop-Deals-Up-to-40-off-free-shipping/22473310.html?iref=rss-c49",
-      "note": "From Dell feed — confirm spec on retailer site"
     }
   ]
 }
