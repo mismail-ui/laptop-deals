@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31 22:42 UTC",
+  "updated": "2027-01-01 13:47 UTC",
   "status": "ok",
   "provider": "serpapi",
   "items": [
@@ -522,20 +522,6 @@
       "firstSeen": "2026-11-24",
       "source": "search",
       "link": "https://www.linkedin.com/posts/jorourkechi_an-amazing-company-to-work-with-identity-activity-7523718885477474304-ylQ4"
-    },
-    {
-      "id": "7522948373553803264",
-      "headline": "... any recommendations!",
-      "snippet": "... any recommendations! #ITAssetDisposal #ITAD #WEEE #ITRecycling ... Close menu. I would suggest contacting any of these companies Vyta n2s Rapid IT Lifecycle Asset ...",
-      "kind": "Needs disposal",
-      "region": "Unspecified",
-      "qty": null,
-      "models": [],
-      "price": null,
-      "posted": "2026-11-02",
-      "firstSeen": "2026-11-19",
-      "source": "search",
-      "link": "https://www.linkedin.com/posts/mark-bricknell_itassetdisposal-itad-weee-activity-7522948373553803264-ZvgS"
     }
   ]
 }
