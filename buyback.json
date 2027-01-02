@@ -1,8 +1,22 @@
 {
-  "updated": "2027-01-01 22:48 UTC",
+  "updated": "2027-01-02 12:24 UTC",
   "status": "ok",
   "provider": "serpapi",
   "items": [
+    {
+      "id": "7541890360575197185",
+      "headline": "Rocycle Collects Electronics on Christmas Eve",
+      "snippet": "If you have an old laptop you need to get rid of, you can use a laptop recycling service like Rocycle. ... old laptops (and desktops too). There could be ...",
+      "kind": "Needs disposal",
+      "region": "Unspecified",
+      "qty": null,
+      "models": [],
+      "price": null,
+      "posted": "2026-12-24",
+      "firstSeen": "2027-01-02",
+      "source": "search",
+      "link": "https://www.linkedin.com/posts/rocycle-llc_twas-the-night-before-christmas-when-all-activity-7541890360575197185-eQ-V"
+    },
     {
       "id": "7540139435414269954",
       "headline": "Techbros Hiring Business Development Representative in ...",
